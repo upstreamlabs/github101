@@ -17,6 +17,6 @@ Solopreneurs的特点是：
 - 自动评分工作流： [.github/workflows/calculate-score.yml](.github/workflows/calculate-score.yml)
 - 首次 Fork 后手动运行：
   1. 打开你 Fork 后的仓库页面，点击 Actions
-  2. 选择 “Calculate Student Score” 工作流
-  3. 点击 “Run workflow”，选择分支 main 并运行
+  2. 选择 "Calculate Student Score" 工作流
+  3. 点击 "Run workflow"，选择分支 main 并运行
   4. 在 Jobs 日志中查看成绩报告
